@@ -1,44 +1,44 @@
 {
- "updated_at": "2026-12-22 11:09",
+ "updated_at": "2026-12-23 07:51",
  "storage": {
-  "used_bytes": 2036584448,
+  "used_bytes": 2075217920,
   "total_bytes": 161042399232,
   "categories": [
    {
     "name": "工作区文件",
-    "bytes": 2217991759,
-    "folders": 4396,
-    "files": 21570
-   },
-   {
-    "name": "代理与运行数据",
-    "bytes": 58493723,
-    "folders": 429,
-    "files": 625
+    "bytes": 2246641047,
+    "folders": 4524,
+    "files": 21779
    },
    {
     "name": "其他",
-    "bytes": 55254637,
+    "bytes": 55320002,
     "folders": 37,
     "files": 1419
    },
    {
+    "name": "代理与运行数据",
+    "bytes": 10066008,
+    "folders": 11,
+    "files": 22
+   },
+   {
     "name": "缓存与依赖",
-    "bytes": 6474323,
+    "bytes": 7130841,
     "folders": 48,
-    "files": 247
+    "files": 254
    },
    {
     "name": "记忆与人设",
-    "bytes": 87868,
+    "bytes": 116849,
     "folders": 5,
-    "files": 16
+    "files": 17
    }
   ]
  },
  "weekly": {
-  "used_percent": 6,
+  "used_percent": 9,
   "reset_at": "Dec 26 at 7:39 AM CST",
-  "extra": "额外额度：已使用 0%，剩余 40 亿 token"
+  "extra": ""
  }
 }
