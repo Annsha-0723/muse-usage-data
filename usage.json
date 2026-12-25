@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-25 07:50",
+ "updated_at": "2026-12-25 16:55",
  "storage": {
-  "used_bytes": 2176884736,
+  "used_bytes": 2188627968,
   "total_bytes": 161042399232,
   "categories": [
    {
     "name": "工作区文件",
-    "bytes": 2400233806,
-    "folders": 5296,
-    "files": 30448
+    "bytes": 2401308157,
+    "folders": 5325,
+    "files": 30459
    },
    {
     "name": "其他",
@@ -24,21 +24,21 @@
    },
    {
     "name": "代理与运行数据",
-    "bytes": 4722029,
+    "bytes": 5879318,
     "folders": 11,
     "files": 22
    },
    {
     "name": "记忆与人设",
-    "bytes": 157638,
+    "bytes": 166051,
     "folders": 5,
     "files": 21
    }
   ]
  },
  "weekly": {
-  "used_percent": 14,
+  "used_percent": 16,
   "reset_at": "Dec 26 at 7:39 AM CST",
-  "extra": "额外额度：已使用 0%"
+  "extra": ""
  }
 }
